@@ -71,20 +71,20 @@ if (nzchar(saintexpress_executable("spc"))) {
   dir.create(workdir)
   saintexpress_run(si, type = "spc", workdir = workdir, use_docker = FALSE)
 }
-#> Input files are: /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/inter.txt, /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/prey.txt, /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/bait.txt
-#> Interaction file: "/tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/inter.txt"
-#> Prey file: "/tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/prey.txt"
-#> Bait file: "/tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/bait.txt"
+#> Input files are: /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/inter.txt, /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/prey.txt, /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/bait.txt
+#> Interaction file: "/tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/inter.txt"
+#> Prey file: "/tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/prey.txt"
+#> Bait file: "/tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/bait.txt"
 #> GO file: ""
-#> Parsing prey file /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/prey.txt ...done.
-#> Parsing prey file /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/bait.txt ...done.
-#> Parsing interaction file /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/inter.txt ...done.
+#> Parsing prey file /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/prey.txt ...done.
+#> Parsing prey file /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/bait.txt ...done.
+#> Parsing interaction file /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/inter.txt ...done.
 #> Setting matrix indices for each interaction...done.
 #> Creating matrix...done.
 #> Creating a list of unique interactions...done.
 #> $listFile
-#>                                                listFile
-#> 1 /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/list.txt
+#>                                               listFile
+#> 1 /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/list.txt
 #> 
 #> $list
 #>    Bait  Prey PreyGene  Spec SpecSum AvgSpec NumReplicates ctrlCounts AvgP MaxP
@@ -95,17 +95,17 @@ if (nzchar(saintexpress_executable("spc"))) {
 #> 2        0        0          0        -0.19          2    0         NA
 #> 
 #> $out
-#>                                                                                                                                                                                      out
-#> 1  Input files are: /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/inter.txt, /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/prey.txt, /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/bait.txt
-#> 2                                                                                                             Interaction file: "/tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/inter.txt"
-#> 3                                                                                                                     Prey file: "/tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/prey.txt"
-#> 4                                                                                                                     Bait file: "/tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/bait.txt"
-#> 5                                                                                                                                                                            GO file: ""
-#> 6                                                                                                       Parsing prey file /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/prey.txt ...done.
-#> 7                                                                                                       Parsing prey file /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/bait.txt ...done.
-#> 8                                                                                               Parsing interaction file /tmp/Rtmpcyn31W/saintexpressbin-1b623ad1a173/inter.txt ...done.
-#> 9                                                                                                                                    Setting matrix indices for each interaction...done.
-#> 10                                                                                                                                                               Creating matrix...done.
-#> 11                                                                                                                                        Creating a list of unique interactions...done.
+#>                                                                                                                                                                                   out
+#> 1  Input files are: /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/inter.txt, /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/prey.txt, /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/bait.txt
+#> 2                                                                                                           Interaction file: "/tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/inter.txt"
+#> 3                                                                                                                   Prey file: "/tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/prey.txt"
+#> 4                                                                                                                   Bait file: "/tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/bait.txt"
+#> 5                                                                                                                                                                         GO file: ""
+#> 6                                                                                                     Parsing prey file /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/prey.txt ...done.
+#> 7                                                                                                     Parsing prey file /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/bait.txt ...done.
+#> 8                                                                                             Parsing interaction file /tmp/RtmpVxywmv/saintexpressbin-1a209ccb12d/inter.txt ...done.
+#> 9                                                                                                                                 Setting matrix indices for each interaction...done.
+#> 10                                                                                                                                                            Creating matrix...done.
+#> 11                                                                                                                                     Creating a list of unique interactions...done.
 #> 
 ```

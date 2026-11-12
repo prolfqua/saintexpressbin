@@ -22,7 +22,8 @@ the current platform.
 
 ## Simulate a small AP-MS experiment
 
-Same generator as the `saintexpress` vignette.
+Same generator as earlier versions of the `SAINTexpress` vignette (the
+package was called saintexpress before its 1.0.0 CRAN release).
 
 ``` r
 simulate_si <- function(seed = 42, mode = c("spc", "int")) {
@@ -75,14 +76,14 @@ res_spc <- saintexpressbin::saintexpress_run(
   cleanup = TRUE,
   use_docker = FALSE
 )
-#> Input files are: /tmp/RtmpC5YS2c/saintexpressbin-spc-1c3a4591f64f/inter.txt, /tmp/RtmpC5YS2c/saintexpressbin-spc-1c3a4591f64f/prey.txt, /tmp/RtmpC5YS2c/saintexpressbin-spc-1c3a4591f64f/bait.txt
-#> Interaction file: "/tmp/RtmpC5YS2c/saintexpressbin-spc-1c3a4591f64f/inter.txt"
-#> Prey file: "/tmp/RtmpC5YS2c/saintexpressbin-spc-1c3a4591f64f/prey.txt"
-#> Bait file: "/tmp/RtmpC5YS2c/saintexpressbin-spc-1c3a4591f64f/bait.txt"
+#> Input files are: /tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/inter.txt, /tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/prey.txt, /tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/bait.txt
+#> Interaction file: "/tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/inter.txt"
+#> Prey file: "/tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/prey.txt"
+#> Bait file: "/tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/bait.txt"
 #> GO file: ""
-#> Parsing prey file /tmp/RtmpC5YS2c/saintexpressbin-spc-1c3a4591f64f/prey.txt ...done.
-#> Parsing prey file /tmp/RtmpC5YS2c/saintexpressbin-spc-1c3a4591f64f/bait.txt ...done.
-#> Parsing interaction file /tmp/RtmpC5YS2c/saintexpressbin-spc-1c3a4591f64f/inter.txt ...done.
+#> Parsing prey file /tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/prey.txt ...done.
+#> Parsing prey file /tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/bait.txt ...done.
+#> Parsing interaction file /tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/inter.txt ...done.
 #> Setting matrix indices for each interaction...done.
 #> Creating matrix...done.
 #> Creating a list of unique interactions...done.
@@ -166,14 +167,14 @@ res_int <- saintexpressbin::saintexpress_run(
   cleanup = TRUE,
   use_docker = FALSE
 )
-#> Input files are: /tmp/RtmpC5YS2c/saintexpressbin-int-1c3a36bad427/inter.txt, /tmp/RtmpC5YS2c/saintexpressbin-int-1c3a36bad427/prey.txt, /tmp/RtmpC5YS2c/saintexpressbin-int-1c3a36bad427/bait.txt
-#> Interaction file: "/tmp/RtmpC5YS2c/saintexpressbin-int-1c3a36bad427/inter.txt"
-#> Prey file: "/tmp/RtmpC5YS2c/saintexpressbin-int-1c3a36bad427/prey.txt"
-#> Bait file: "/tmp/RtmpC5YS2c/saintexpressbin-int-1c3a36bad427/bait.txt"
+#> Input files are: /tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/inter.txt, /tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/prey.txt, /tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/bait.txt
+#> Interaction file: "/tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/inter.txt"
+#> Prey file: "/tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/prey.txt"
+#> Bait file: "/tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/bait.txt"
 #> GO file: ""
-#> Parsing prey file /tmp/RtmpC5YS2c/saintexpressbin-int-1c3a36bad427/prey.txt ...done.
-#> Parsing prey file /tmp/RtmpC5YS2c/saintexpressbin-int-1c3a36bad427/bait.txt ...done.
-#> Parsing interaction file /tmp/RtmpC5YS2c/saintexpressbin-int-1c3a36bad427/inter.txt ...done.
+#> Parsing prey file /tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/prey.txt ...done.
+#> Parsing prey file /tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/bait.txt ...done.
+#> Parsing interaction file /tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/inter.txt ...done.
 #> Setting matrix indices for each interaction...done.
 #> Creating matrix...done.
 #> Creating a list of unique interactions...done.
@@ -205,11 +206,11 @@ engines are compared side by side on the TIP49 reference dataset in
 sessionInfo()
 #> R version 4.6.2 (2026-10-29)
 #> Platform: x86_64-pc-linux-gnu
-#> Running under: Ubuntu 24.04.5 LTS
+#> Running under: Ubuntu 26.04.1 LTS
 #> 
 #> Matrix products: default
 #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 #> 
 #> locale:
 #>  [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
@@ -226,7 +227,7 @@ sessionInfo()
 #> loaded via a namespace (and not attached):
 #>  [1] crayon_1.5.3          vctrs_0.7.3           cli_3.6.6            
 #>  [4] knitr_1.52            rlang_1.3.0           xfun_0.62            
-#>  [7] saintexpressbin_0.0.1 otel_0.2.0            textshaping_1.0.5    
+#>  [7] saintexpressbin_0.0.1 otel_0.3.0            textshaping_1.0.5    
 #> [10] jsonlite_2.0.0        bit_4.6.0             glue_1.8.1           
 #> [13] htmltools_0.5.9       ragg_1.5.2            sass_0.4.10          
 #> [16] hms_1.1.4             rmarkdown_2.32        tibble_3.3.1         
