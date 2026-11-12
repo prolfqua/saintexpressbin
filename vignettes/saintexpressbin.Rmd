@@ -36,7 +36,7 @@ have_binary <- nzchar(saintexpressbin::saintexpress_executable("spc")) &&
 
 ## Simulate a small AP-MS experiment
 
-Same generator as the `saintexpress` vignette.
+Same generator as earlier versions of the `SAINTexpress` vignette (the package was called saintexpress before its 1.0.0 CRAN release).
 
 ```{r simulate, eval = TRUE}
 simulate_si <- function(seed = 42, mode = c("spc", "int")) {
