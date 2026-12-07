@@ -76,14 +76,14 @@ res_spc <- saintexpressbin::saintexpress_run(
   cleanup = TRUE,
   use_docker = FALSE
 )
-#> Input files are: /tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/inter.txt, /tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/prey.txt, /tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/bait.txt
-#> Interaction file: "/tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/inter.txt"
-#> Prey file: "/tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/prey.txt"
-#> Bait file: "/tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/bait.txt"
+#> Input files are: /tmp/Rtmp9HPJeb/saintexpressbin-spc-1f2d119a72a5/inter.txt, /tmp/Rtmp9HPJeb/saintexpressbin-spc-1f2d119a72a5/prey.txt, /tmp/Rtmp9HPJeb/saintexpressbin-spc-1f2d119a72a5/bait.txt
+#> Interaction file: "/tmp/Rtmp9HPJeb/saintexpressbin-spc-1f2d119a72a5/inter.txt"
+#> Prey file: "/tmp/Rtmp9HPJeb/saintexpressbin-spc-1f2d119a72a5/prey.txt"
+#> Bait file: "/tmp/Rtmp9HPJeb/saintexpressbin-spc-1f2d119a72a5/bait.txt"
 #> GO file: ""
-#> Parsing prey file /tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/prey.txt ...done.
-#> Parsing prey file /tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/bait.txt ...done.
-#> Parsing interaction file /tmp/RtmpYPXyps/saintexpressbin-spc-1af51052e4c1/inter.txt ...done.
+#> Parsing prey file /tmp/Rtmp9HPJeb/saintexpressbin-spc-1f2d119a72a5/prey.txt ...done.
+#> Parsing prey file /tmp/Rtmp9HPJeb/saintexpressbin-spc-1f2d119a72a5/bait.txt ...done.
+#> Parsing interaction file /tmp/Rtmp9HPJeb/saintexpressbin-spc-1f2d119a72a5/inter.txt ...done.
 #> Setting matrix indices for each interaction...done.
 #> Creating matrix...done.
 #> Creating a list of unique interactions...done.
@@ -167,14 +167,14 @@ res_int <- saintexpressbin::saintexpress_run(
   cleanup = TRUE,
   use_docker = FALSE
 )
-#> Input files are: /tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/inter.txt, /tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/prey.txt, /tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/bait.txt
-#> Interaction file: "/tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/inter.txt"
-#> Prey file: "/tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/prey.txt"
-#> Bait file: "/tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/bait.txt"
+#> Input files are: /tmp/Rtmp9HPJeb/saintexpressbin-int-1f2d6bf3ee83/inter.txt, /tmp/Rtmp9HPJeb/saintexpressbin-int-1f2d6bf3ee83/prey.txt, /tmp/Rtmp9HPJeb/saintexpressbin-int-1f2d6bf3ee83/bait.txt
+#> Interaction file: "/tmp/Rtmp9HPJeb/saintexpressbin-int-1f2d6bf3ee83/inter.txt"
+#> Prey file: "/tmp/Rtmp9HPJeb/saintexpressbin-int-1f2d6bf3ee83/prey.txt"
+#> Bait file: "/tmp/Rtmp9HPJeb/saintexpressbin-int-1f2d6bf3ee83/bait.txt"
 #> GO file: ""
-#> Parsing prey file /tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/prey.txt ...done.
-#> Parsing prey file /tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/bait.txt ...done.
-#> Parsing interaction file /tmp/RtmpYPXyps/saintexpressbin-int-1af5417c5974/inter.txt ...done.
+#> Parsing prey file /tmp/Rtmp9HPJeb/saintexpressbin-int-1f2d6bf3ee83/prey.txt ...done.
+#> Parsing prey file /tmp/Rtmp9HPJeb/saintexpressbin-int-1f2d6bf3ee83/bait.txt ...done.
+#> Parsing interaction file /tmp/Rtmp9HPJeb/saintexpressbin-int-1f2d6bf3ee83/inter.txt ...done.
 #> Setting matrix indices for each interaction...done.
 #> Creating matrix...done.
 #> Creating a list of unique interactions...done.
@@ -226,15 +226,15 @@ sessionInfo()
 #> 
 #> loaded via a namespace (and not attached):
 #>  [1] crayon_1.5.3          vctrs_0.7.3           cli_3.6.6            
-#>  [4] knitr_1.52            rlang_1.3.0           xfun_0.62            
-#>  [7] saintexpressbin_0.0.1 otel_0.3.0            textshaping_1.0.5    
+#>  [4] knitr_1.52            rlang_1.3.0           xfun_0.63            
+#>  [7] saintexpressbin_0.0.2 otel_0.3.0            textshaping_1.1.0    
 #> [10] jsonlite_2.0.0        bit_4.6.0             glue_1.8.1           
-#> [13] htmltools_0.5.9       ragg_1.5.2            sass_0.4.10          
+#> [13] htmltools_0.5.9       ragg_1.5.2            sass_0.5.0           
 #> [16] hms_1.1.4             rmarkdown_2.32        tibble_3.3.1         
 #> [19] evaluate_1.0.5        jquerylib_0.1.4       tzdb_0.5.0           
 #> [22] fastmap_1.2.0         yaml_2.3.12           lifecycle_1.0.5      
 #> [25] compiler_4.6.2        fs_2.1.0              pkgconfig_2.0.3      
-#> [28] htmlwidgets_1.6.4     systemfonts_1.3.2     digest_0.6.39        
+#> [28] htmlwidgets_1.6.4     systemfonts_1.3.5     digest_0.6.39        
 #> [31] R6_2.6.1              tidyselect_1.2.1      readr_2.2.0          
 #> [34] parallel_4.6.2        vroom_1.7.1           pillar_1.11.1        
 #> [37] magrittr_2.0.5        bslib_0.12.0          bit64_4.8.6          

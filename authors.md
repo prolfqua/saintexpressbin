@@ -17,13 +17,13 @@ Source:
 [`DESCRIPTION`](https://github.com/prolfqua/saintexpressbin/blob/main/DESCRIPTION)
 
 Wolski W, Choi H, Fermin D (2026). *saintexpressbin: SAINTexpress Native
-Binaries and Runner*. R package version 0.0.1,
+Binaries and Runner*. R package version 0.0.2,
 <https://prolfqua.github.io/saintexpressbin/>.
 
     @Manual{,
       title = {saintexpressbin: SAINTexpress Native Binaries and Runner},
       author = {Witold Wolski and Hyungwon Choi and Damian Fermin},
       year = {2026},
-      note = {R package version 0.0.1},
+      note = {R package version 0.0.2},
       url = {https://prolfqua.github.io/saintexpressbin/},
     }

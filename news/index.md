@@ -1,5 +1,14 @@
 # Changelog
 
+## saintexpressbin 0.0.2
+
+- The macOS (arm64) SAINTexpress executables are rebuilt from the 3.6.3
+  sources with Boost linked statically, so they no longer break when
+  Homebrew upgrades Boost (they aborted with a missing
+  `boost::program_options` symbol under Boost 1.92). They still load
+  nlopt from Homebrew (`/opt/homebrew/opt/nlopt`). TIP49 output is
+  identical to the previous build.
+
 ## saintexpressbin 0.0.1
 
 - The vignette refers to the pure-R package by its new name,
