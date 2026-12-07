@@ -71,20 +71,20 @@ if (nzchar(saintexpress_executable("spc"))) {
   dir.create(workdir)
   saintexpress_run(si, type = "spc", workdir = workdir, use_docker = FALSE)
 }
-#> Input files are: /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/inter.txt, /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/prey.txt, /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/bait.txt
-#> Interaction file: "/tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/inter.txt"
-#> Prey file: "/tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/prey.txt"
-#> Bait file: "/tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/bait.txt"
+#> Input files are: /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/inter.txt, /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/prey.txt, /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/bait.txt
+#> Interaction file: "/tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/inter.txt"
+#> Prey file: "/tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/prey.txt"
+#> Bait file: "/tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/bait.txt"
 #> GO file: ""
-#> Parsing prey file /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/prey.txt ...done.
-#> Parsing prey file /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/bait.txt ...done.
-#> Parsing interaction file /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/inter.txt ...done.
+#> Parsing prey file /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/prey.txt ...done.
+#> Parsing prey file /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/bait.txt ...done.
+#> Parsing interaction file /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/inter.txt ...done.
 #> Setting matrix indices for each interaction...done.
 #> Creating matrix...done.
 #> Creating a list of unique interactions...done.
 #> $listFile
 #>                                                listFile
-#> 1 /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/list.txt
+#> 1 /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/list.txt
 #> 
 #> $list
 #>    Bait  Prey PreyGene  Spec SpecSum AvgSpec NumReplicates ctrlCounts AvgP MaxP
@@ -96,14 +96,14 @@ if (nzchar(saintexpress_executable("spc"))) {
 #> 
 #> $out
 #>                                                                                                                                                                                      out
-#> 1  Input files are: /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/inter.txt, /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/prey.txt, /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/bait.txt
-#> 2                                                                                                             Interaction file: "/tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/inter.txt"
-#> 3                                                                                                                     Prey file: "/tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/prey.txt"
-#> 4                                                                                                                     Bait file: "/tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/bait.txt"
+#> 1  Input files are: /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/inter.txt, /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/prey.txt, /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/bait.txt
+#> 2                                                                                                             Interaction file: "/tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/inter.txt"
+#> 3                                                                                                                     Prey file: "/tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/prey.txt"
+#> 4                                                                                                                     Bait file: "/tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/bait.txt"
 #> 5                                                                                                                                                                            GO file: ""
-#> 6                                                                                                       Parsing prey file /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/prey.txt ...done.
-#> 7                                                                                                       Parsing prey file /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/bait.txt ...done.
-#> 8                                                                                               Parsing interaction file /tmp/Rtmpv6JhHN/saintexpressbin-1e552db8ad9b/inter.txt ...done.
+#> 6                                                                                                       Parsing prey file /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/prey.txt ...done.
+#> 7                                                                                                       Parsing prey file /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/bait.txt ...done.
+#> 8                                                                                               Parsing interaction file /tmp/RtmpPJI2mX/saintexpressbin-1caa33fd63f4/inter.txt ...done.
 #> 9                                                                                                                                    Setting matrix indices for each interaction...done.
 #> 10                                                                                                                                                               Creating matrix...done.
 #> 11                                                                                                                                        Creating a list of unique interactions...done.
